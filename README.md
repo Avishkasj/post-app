@@ -1,4 +1,10 @@
 # Posts App
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-08-26 at 20 59 43" src="https://github.com/user-attachments/assets/0c0be9ef-b3d9-416b-a13e-5fd1d88731dc" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-08-26 at 20 59 36" src="https://github.com/user-attachments/assets/520ba2bf-ab6d-4317-a51c-a3221ab9b373" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-08-26 at 20 59 39" src="https://github.com/user-attachments/assets/98a70830-0ebe-46f2-ba2a-a98d7c10001a" />
+
+
+
 
 A production-quality Flutter client for the [DummyJSON](https://dummyjson.com) API: username/password
 authentication with persisted sessions, and a searchable, paginated posts feed with a detail view.

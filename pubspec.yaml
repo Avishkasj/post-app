@@ -1,0 +1,46 @@
+name: posts_app
+description: "A production-quality Posts application built against the DummyJSON API."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management. flutter_bloc gives us a strict, testable separation
+  # between UI (widgets) and business logic (Bloc/Cubit), with an explicit,
+  # predictable event -> state pipeline that is easy to unit test in
+  # isolation from Flutter widgets (see bloc_test in dev_dependencies).
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+
+  # Networking. Dio gives us interceptors (for attaching the bearer token),
+  # structured DioException typing, and easy timeout configuration - all of
+  # which we rely on to map infrastructure errors into typed failures.
+  dio: ^5.7.0
+
+  # Local session persistence.
+  shared_preferences: ^2.3.3
+
+  # Centralized, constructor-injection-friendly dependency graph. get_it acts
+  # purely as a composition root (see lib/core/di/injection_container.dart);
+  # every class still receives its dependencies via its constructor, so
+  # nothing in the app reaches into the locator directly except main.dart.
+  get_it: ^8.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.4
+  bloc_test: ^10.0.0
+
+flutter:
+  uses-material-design: true
